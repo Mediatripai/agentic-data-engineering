@@ -1,0 +1,5 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Coming Earth Training Dashboard</title>
+<style>body{font:18px system-ui;background:#101c24;color:#eff7f5;max-width:900px;margin:48px auto;padding:20px}h1{color:#79e1bc}pre{white-space:pre-wrap;background:#1d3039;padding:20px;border-radius:12px}input{padding:12px;width:90%}</style>
+<h1>Coming Earth • Training Dashboard</h1><p>Synthetic data only. Load a local summary.json exported by this course.</p>
+<input type="file" id="file" accept="application/json"><pre id="out">Choose runtime/published/summary.json after reviewing and publishing locally.</pre>
+<script>document.querySelector('#file').onchange=async e=>{try{const d=JSON.parse(await e.target.files[0].text());document.querySelector('#out').textContent=JSON.stringify(d,null,2)}catch(e){document.querySelector('#out').textContent='Invalid JSON: '+e.message}}</script></html>

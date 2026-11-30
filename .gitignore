@@ -1,0 +1,38 @@
+﻿
+# Local environments
+.env
+.env.*
+.venv/
+venv/
+node_modules/
+__pycache__/
+.ipynb_checkpoints/
+
+# Sensitive data
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.parquet
+*.pem
+*.key
+data/
+datasets/
+uploads/
+credentials/
+secrets/
+vectorstore/
+chroma/
+
+# Generated files
+build/
+dist/
+.next/
+.gradle/
+*.apk
+*.log
+*.jar
+*.tflite
+*.gguf
+*.safetensors
+

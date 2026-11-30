@@ -1,0 +1,24 @@
+{
+  "bronze": 9,
+  "silver": 5,
+  "quarantine": 3,
+  "cities": [
+    {
+      "city": "Bronx",
+      "readings": 2,
+      "kwh": 175.0
+    },
+    {
+      "city": "Harlem",
+      "readings": 2,
+      "kwh": 175.0
+    },
+    {
+      "city": "Queens",
+      "readings": 1,
+      "kwh": 40.0
+    }
+  ],
+  "total_kwh": 390.0,
+  "synthetic": true
+}
